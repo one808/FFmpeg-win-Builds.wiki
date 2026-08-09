@@ -1,49 +1,49 @@
 # Latest Autobuilds
 
-[win32-gpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-gpl-7.1.zip)
+[win32-gpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-gpl-7.1.zip)
 
-[win32-gpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-gpl-8.1.zip)
+[win32-gpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-gpl-8.1.zip)
 
-[win32-gpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-gpl-shared-7.1.zip)
+[win32-gpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-gpl-shared-7.1.zip)
 
-[win32-gpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-gpl-shared-8.1.zip)
+[win32-gpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-gpl-shared-8.1.zip)
 
-[win32-gpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win32-gpl-shared.zip)
+[win32-gpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win32-gpl-shared.zip)
 
-[win32-gpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win32-gpl.zip)
+[win32-gpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win32-gpl.zip)
 
-[win32-lgpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-lgpl-7.1.zip)
+[win32-lgpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-lgpl-7.1.zip)
 
-[win32-lgpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-lgpl-8.1.zip)
+[win32-lgpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-lgpl-8.1.zip)
 
-[win32-lgpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-lgpl-shared-7.1.zip)
+[win32-lgpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win32-lgpl-shared-7.1.zip)
 
-[win32-lgpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-lgpl-shared-8.1.zip)
+[win32-lgpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win32-lgpl-shared-8.1.zip)
 
-[win32-lgpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win32-lgpl-shared.zip)
+[win32-lgpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win32-lgpl-shared.zip)
 
-[win32-lgpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win32-lgpl.zip)
+[win32-lgpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win32-lgpl.zip)
 
-[win64-gpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-gpl-7.1.zip)
+[win64-gpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-gpl-7.1.zip)
 
-[win64-gpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-gpl-8.1.zip)
+[win64-gpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-gpl-8.1.zip)
 
-[win64-gpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-gpl-shared-7.1.zip)
+[win64-gpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-gpl-shared-7.1.zip)
 
-[win64-gpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-gpl-shared-8.1.zip)
+[win64-gpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-gpl-shared-8.1.zip)
 
-[win64-gpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win64-gpl.zip)
+[win64-gpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win64-gpl.zip)
 
-[win64-lgpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-lgpl-7.1.zip)
+[win64-lgpl-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-lgpl-7.1.zip)
 
-[win64-lgpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-lgpl-8.1.zip)
+[win64-lgpl-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-lgpl-8.1.zip)
 
-[win64-lgpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-lgpl-shared-7.1.zip)
+[win64-lgpl-shared-7.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n7.1.5-12-g1fdbca85aa-win64-lgpl-shared-7.1.zip)
 
-[win64-lgpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-lgpl-shared-8.1.zip)
+[win64-lgpl-shared-8.1](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-lgpl-shared-8.1.zip)
 
-[win64-lgpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win64-lgpl-shared.zip)
 
-[win64-lgpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-08-13-56/ffmpeg-N-125994-gf944afd040-win64-lgpl.zip)
+[win64-lgpl](https://github.com/one808/FFmpeg-win-Builds/releases/download/autobuild-2026-08-09-13-58/ffmpeg-N-126000-g1e0279143d-win64-lgpl.zip)
